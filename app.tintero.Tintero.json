@@ -1,9 +1,9 @@
 {
   "app-id": "app.tintero.Tintero",
   "runtime": "org.gnome.Platform",
-  "runtime-version": "49",
+  "runtime-version": "51",
   "sdk": "org.gnome.Sdk",
-  "command": "app",
+  "command": "tintero",
   "finish-args": [
     "--share=network",
     "--share=ipc",
@@ -13,7 +13,6 @@
     "--device=dri",
     "--talk-name=org.freedesktop.secrets",
     "--env=GDK_BACKEND=wayland,x11",
-    "--env=WEBKIT_DISABLE_DMABUF_RENDERER=1",
     "--filesystem=xdg-documents",
     "--filesystem=xdg-download",
     "--filesystem=xdg-desktop",
@@ -255,15 +254,15 @@
         {
           "type": "file",
           "only-arches": ["x86_64"],
-          "url": "https://github.com/fnadalrod/Releases-Tintero/releases/download/0.10.11/Tintero.deb",
-          "sha256": "19d80fb0e2bcc3fd57712651da3fd6bb736cc792fe03b3b055fadf9e1c62693f",
+          "url": "https://github.com/fnadalrod/Releases-Tintero/releases/download/0.10.12/Tintero.deb",
+          "sha256": "96dffb408d43cce5ee890841ddd9fc48f62a9a97f18c7ed9e7c91353c5dccd34",
           "dest-filename": "Tintero.deb"
         },
         {
           "type": "file",
           "only-arches": ["aarch64"],
-          "url": "https://github.com/fnadalrod/Releases-Tintero/releases/download/0.10.11/Tintero-arm64.deb",
-          "sha256": "4ddeb82a09775921cbe6e41bd7a4ddf8a8e557745d20ddd6b29cbaafa923b6d3",
+          "url": "https://github.com/fnadalrod/Releases-Tintero/releases/download/0.10.12/Tintero-arm64.deb",
+          "sha256": "ac8a7760ccda20fc1c542cf84a8bc24dc9e387566829646e45f1d46a456778d4",
           "dest-filename": "Tintero.deb"
         }
       ]
