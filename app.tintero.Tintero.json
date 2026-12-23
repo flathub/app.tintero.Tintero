@@ -9,7 +9,6 @@
     "--share=ipc",
     "--socket=wayland",
     "--socket=fallback-x11",
-    "--env=WEBKIT_DISABLE_DMABUF_RENDERER=1",
     "--socket=pulseaudio",
     "--device=dri",
     "--talk-name=org.freedesktop.secrets",
@@ -255,15 +254,15 @@
         {
           "type": "file",
           "only-arches": ["x86_64"],
-          "url": "https://github.com/fnadalrod/Releases-Tintero/releases/download/0.10.13/Tintero.deb",
-          "sha256": "38e3c79295008b5de825a67208544613f3e9206e9d3bd9fd24b71d40eb7b2a21",
+          "url": "https://github.com/fnadalrod/Releases-Tintero/releases/download/0.10.14/Tintero.deb",
+          "sha256": "b70d209e1fa252ac5d813f903c02a42f3eb8247ccde7d9e185fff6ad4c7825fa",
           "dest-filename": "Tintero.deb"
         },
         {
           "type": "file",
           "only-arches": ["aarch64"],
-          "url": "https://github.com/fnadalrod/Releases-Tintero/releases/download/0.10.13/Tintero-arm64.deb",
-          "sha256": "f250c082426c86ce7907aea765989717d822783f1ad677a72b99ae9cbcdf11ea",
+          "url": "https://github.com/fnadalrod/Releases-Tintero/releases/download/0.10.14/Tintero-arm64.deb",
+          "sha256": "3ffa0f64af4b272a00d15cd2ab550e97888df038d17f141560281a9301d6ba99",
           "dest-filename": "Tintero.deb"
         }
       ]
