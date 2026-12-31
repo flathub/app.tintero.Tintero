@@ -254,15 +254,15 @@
         {
           "type": "file",
           "only-arches": ["x86_64"],
-          "url": "https://github.com/fnadalrod/Releases-Tintero/releases/download/0.10.15/Tintero.deb",
-          "sha256": "6db1aee1f94f4f7f2a55e7d8f978cab7f763826a93ece2ea5fdc4d49d8442240",
+          "url": "https://github.com/fnadalrod/Releases-Tintero/releases/download/0.10.16/Tintero.deb",
+          "sha256": "41b5da56247d1d744a29d75bf53ca74fdc9a32a2f6c5de7b657a81e064d9e609",
           "dest-filename": "Tintero.deb"
         },
         {
           "type": "file",
           "only-arches": ["aarch64"],
-          "url": "https://github.com/fnadalrod/Releases-Tintero/releases/download/0.10.15/Tintero-arm64.deb",
-          "sha256": "f1bffb9282d35620e54b532524ae35ded2098ef696a8afb5e1e3581479c8e070",
+          "url": "https://github.com/fnadalrod/Releases-Tintero/releases/download/0.10.16/Tintero-arm64.deb",
+          "sha256": "3824c01ef99245f7a9669679d2f14f1e658089e0b214fbf8c0874144b154b21b",
           "dest-filename": "Tintero.deb"
         }
       ]
